@@ -1,21 +1,15 @@
 {
   "afgehandeld": {
-    "krab|Krabben|06:00|2026-11-30": "2026-11-30T07:09+01:00",
-    "vorst|vorst|19:00|2026-11-30": "2026-11-30T19:29+01:00",
-    "fiets|Werk|19:00|2026-11-30": "2026-11-30T19:29+01:00",
     "krab|Krabben|06:00|2026-12-01": "2026-12-01T08:12+01:00",
     "vorst|vorst|19:00|2026-12-01": "2026-12-01T19:24+01:00",
     "fiets|Werk|19:00|2026-12-01": "2026-12-01T19:24+01:00",
     "krab|Krabben|06:00|2026-12-02": "2026-12-02T07:52+01:00",
     "vorst|vorst|19:00|2026-12-02": "2026-12-02T20:51+01:00",
-    "fiets|Werk|19:00|2026-12-02": "2026-12-02T20:51+01:00"
+    "fiets|Werk|19:00|2026-12-02": "2026-12-02T20:51+01:00",
+    "vorst|vorst|19:00|2026-12-03": "2026-12-03T19:42+01:00",
+    "fiets|Werk|19:00|2026-12-03": "2026-12-03T19:42+01:00"
   },
   "verstuurd": [
-    {
-      "tijd": "2026-11-22T19:23+01:00",
-      "titel": "Werk: fietsweer morgen",
-      "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · -5 °C\n🚲 Terug 17:00: droog, weinig wind · 1 °C"
-    },
     {
       "tijd": "2026-11-23T06:41+01:00",
       "titel": "Krabben: ruiten krabben vandaag",
@@ -110,7 +104,12 @@
       "tijd": "2026-12-02T20:51+01:00",
       "titel": "Werk: beter de auto morgen",
       "tekst": "Ederveen, Gelderland\n🚗 Heen 07:20: buien tot 0,9 mm/uur, ca. 35 min regen tijdens je rit · 7 °C\n🚲 Terug 17:00: droog, weinig wind · 6 °C"
+    },
+    {
+      "tijd": "2026-12-03T19:42+01:00",
+      "titel": "Werk: fietsweer morgen",
+      "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 6 °C\n🚲 Terug 17:00: droog, weinig wind · 6 °C"
     }
   ],
-  "laatste_controle": "2026-12-02T20:51+01:00"
+  "laatste_controle": "2026-12-03T19:42+01:00"
 }
