@@ -1,9 +1,7 @@
 {
   "afgehandeld": {
-    "krab|Krabben|06:00|2026-12-05": "2026-12-05T06:30+01:00",
-    "vorst|vorst|19:00|2026-12-05": "2026-12-05T20:31+01:00",
-    "fiets|Werk|19:00|2026-12-05": "2026-12-05T20:31+01:00",
-    "krab|Krabben|06:00|2026-12-08": "2026-12-08T06:19+01:00"
+    "krab|Krabben|06:00|2026-12-08": "2026-12-08T06:19+01:00",
+    "krab|Krabben|06:00|2026-12-10": "2026-12-10T06:53+01:00"
   },
   "verstuurd": [
     {
@@ -107,5 +105,5 @@
       "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 6 °C\n🚲 Terug 17:00: droog, weinig wind · 6 °C"
     }
   ],
-  "laatste_controle": "2026-12-08T06:19+01:00"
+  "laatste_controle": "2026-12-10T06:53+01:00"
 }
