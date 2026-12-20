@@ -5,14 +5,11 @@
     "krab|Krabben|06:00|2026-12-19": "2026-12-19T06:15+01:00",
     "vorst|vorst|19:00|2026-12-19": "2026-12-19T20:20+01:00",
     "fiets|Werk|19:00|2026-12-19": "2026-12-19T20:20+01:00",
-    "krab|Krabben|06:00|2026-12-20": "2026-12-20T07:36+01:00"
+    "krab|Krabben|06:00|2026-12-20": "2026-12-20T07:36+01:00",
+    "vorst|vorst|19:00|2026-12-20": "2026-12-20T21:47+01:00",
+    "fiets|Werk|19:00|2026-12-20": "2026-12-20T21:47+01:00"
   },
   "verstuurd": [
-    {
-      "tijd": "2026-11-23T06:41+01:00",
-      "titel": "Krabben: ruiten krabben vandaag",
-      "tekst": "Ederveen, Gelderland\n🧊 Vertrek 07:30: vriest vannacht (-5 °C), vochtige lucht"
-    },
     {
       "tijd": "2026-11-23T19:37+01:00",
       "titel": "Vorst verwacht",
@@ -107,7 +104,12 @@
       "tijd": "2026-12-03T19:42+01:00",
       "titel": "Werk: fietsweer morgen",
       "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 6 °C\n🚲 Terug 17:00: droog, weinig wind · 6 °C"
+    },
+    {
+      "tijd": "2026-12-20T21:47+01:00",
+      "titel": "Werk: fietsweer morgen",
+      "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 5 °C\n🚲 Terug 17:00: droog, weinig wind · 8 °C"
     }
   ],
-  "laatste_controle": "2026-12-20T07:36+01:00"
+  "laatste_controle": "2026-12-20T21:47+01:00"
 }
