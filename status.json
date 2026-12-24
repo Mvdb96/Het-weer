@@ -1,13 +1,10 @@
 {
   "afgehandeld": {
-    "krab|Krabben|06:00|2026-12-24": "2026-12-24T08:54+01:00"
+    "krab|Krabben|06:00|2026-12-24": "2026-12-24T08:54+01:00",
+    "vorst|vorst|19:00|2026-12-24": "2026-12-24T21:48+01:00",
+    "fiets|Werk|19:00|2026-12-24": "2026-12-24T21:48+01:00"
   },
   "verstuurd": [
-    {
-      "tijd": "2026-11-23T19:37+01:00",
-      "titel": "Vorst verwacht",
-      "tekst": "Ederveen, Gelderland: het wordt -3.2 °C (di 06:00). Dat is op of onder je grens van 1 °C."
-    },
     {
       "tijd": "2026-11-23T19:37+01:00",
       "titel": "Werk: fietsweer morgen",
@@ -102,7 +99,12 @@
       "tijd": "2026-12-20T21:47+01:00",
       "titel": "Werk: fietsweer morgen",
       "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 5 °C\n🚲 Terug 17:00: droog, weinig wind · 8 °C"
+    },
+    {
+      "tijd": "2026-12-24T21:48+01:00",
+      "titel": "Werk: fietsweer morgen",
+      "tekst": "Ederveen, Gelderland\n🚲 Heen 07:20: droog, weinig wind · 12 °C\n🚲 Terug 17:00: droog, weinig wind · 12 °C"
     }
   ],
-  "laatste_controle": "2026-12-24T08:54+01:00"
+  "laatste_controle": "2026-12-24T21:48+01:00"
 }
